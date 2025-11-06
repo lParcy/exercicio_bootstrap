@@ -1,0 +1,26 @@
+body {
+    margin: 0;
+    height: 100vh; 
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    background-color: #f3f3f3;
+}
+.container {
+    text-align: center;
+    transform: scale(1.5);
+    
+}
+
+form input,
+form textarea,
+form button {
+    display: block;
+    width: 320px;
+    margin-bottom: 8px;
+    padding: 20px;
+    border-radius: 15px;
+    background: #fff;
+    margin-left: 480px;
+
+}
